@@ -192,6 +192,11 @@
 				"Parasite Armor Viral Max Amplifier": "Parasite Armor Viral Cure Max Amplifier"
 			}
 		},
+		"TestDummy Config": {
+			"Toggle Mixins": {
+				"Dummy Damage Value Patch (MmmMmmMmmMmm)": ""
+			}
+		},
 		"Vanilla Config": {
 			"Toggle Mixins": {
 				"Chunk OnBlockAdded ConcretePowder Disable (Vanilla)": "ConcretePowder Skip OnBlockAdded (Vanilla)",

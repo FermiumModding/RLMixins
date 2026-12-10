@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "rlmixins.mixin",
+  "refmap": "mixins.rlmixins.refmap.json",
+  "compatibilityLevel": "JAVA_8",
+  "target": "@env(DEFAULT)",
+  "minVersion": "0.8",
+  "mixins": [
+    "testdummy.DamageMessage_DamageValueMixin"
+  ],
+  "client": [
+    "testdummy.RenderFloatingNumber_DamageValueMixin"
+  ]
+}

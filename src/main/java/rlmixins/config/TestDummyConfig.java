@@ -32,4 +32,17 @@ public class TestDummyConfig {
             reason = "Requires mod to properly function"
     )
     public boolean dummyNoHeal = false;
+
+    @Config.Comment("Makes the Dummy display damage values instead of hearts (Only for the old MmmMmmMmmMmm before TestDummy 2.0)")
+    @Config.Name("Dummy Damage Value Patch (MmmMmmMmmMmm)")
+    @MixinConfig.MixinToggle(lateMixin = "mixins.rlmixins.late.testdummy.damagevalue.json", defaultValue = false)
+    @Config.RequiresMcRestart
+    @MixinConfig.CompatHandling(
+            modid = ModLoadedUtil.TestDummy_MODID,
+            modName = "MmmMmmMmmMmm",
+            desired = true,
+            warnIngame = false,
+            reason = "Requires the old MmmMmmMmmMmm, not TestDummy 2.0+"
+    )
+    public boolean dummyDamageValue = false;
 }
