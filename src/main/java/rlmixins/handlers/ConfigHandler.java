@@ -32,6 +32,9 @@ public class ConfigHandler {
 	@Config.Name("DefiledLands Config")
 	public static final DefiledLandsConfig DEFILEDLANDS_CONFIG = new DefiledLandsConfig();
 	
+	@Config.Name("DynamicTrees Config")
+	public static final DynamicTreesConfig DYNAMICTREES_CONFIG = new DynamicTreesConfig();
+	
 	@Config.Name("EpicSiegeMod Config")
 	public static final EpicSiegeModConfig EPICSIEGEMOD_CONFIG = new EpicSiegeModConfig();
 

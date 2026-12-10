@@ -73,6 +73,7 @@ dependencies {
     compileOnly fg.deobf("curse.maven:chunkanimator-${chunkanimator_version}")
     compileOnly fg.deobf("curse.maven:defiledlands-${defiledlands_version}")
     compileOnly fg.deobf("curse.maven:distinctdamagedescriptions-${distinctdamagedescriptions_version}")
+    compileOnly fg.deobf("curse.maven:dynamictrees-${dynamictrees_version}")
     compileOnly fg.deobf("curse.maven:epicsiegemod-${epicsiegemod_version}")
     compileOnly fg.deobf("curse.maven:firstaid-${firstaid_version}")
     compileOnly fg.deobf("curse.maven:infernalmobs-${infernalmobs_version}")

@@ -53,6 +53,11 @@
 				"Scarlite Sword Effect Amplifier": ""
 			}
 		},
+		"DynamicTrees Config": {
+			"Toggle Mixins": {
+				"Supress DT Branch Errors (DynamicTrees)": "Suppress Branch Errors (DynamicTrees)"
+			}
+		},
 		"EpicSiegeMod Config": {
 			"Toggle Mixins": {
 				"Digging AI (Epic Siege Mod)": "Digging AI Patch (EpicSiegeMod)"
