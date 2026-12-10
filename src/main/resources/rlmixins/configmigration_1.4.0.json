@@ -652,7 +652,8 @@
 				"Rework Waystone Used Name Check (Waystones)": ""
 			},
 			"Server Options": {
-				"Village Waystones Remove Biome Name": ""
+				"Village Waystones Remove Biome Name": "",
+				"Waystones Ignore Used Names": ""
 			}
 		}
 	},
