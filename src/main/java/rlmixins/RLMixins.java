@@ -8,11 +8,13 @@ import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import rlmixins.handlers.ConfigHandler;
+import rlmixins.handlers.ConfigMigrationHandler;
 import rlmixins.loot.EnchantSpecific;
 import rlmixins.loot.PotionSpecific;
 import rlmixins.proxy.CommonProxy;
+import rlmixins.util.ConfigMigrator;
 
-@Mod(modid = RLMixins.MODID, version = RLMixins.VERSION, name = RLMixins.NAME, dependencies = "required:fermiumbooter@[1.6.0,)")
+@Mod(modid = RLMixins.MODID, version = RLMixins.VERSION, name = RLMixins.NAME, dependencies = "required:fermiumbooter@[1.6.0,);before:fermiummixins")
 public class RLMixins {
     
     public static final String MODID = "rlmixins";
@@ -25,6 +27,10 @@ public class RLMixins {
 	
 	@Instance(MODID)
 	public static RLMixins instance;
+
+    public RLMixins() {
+        ConfigMigrator.migrateAnnotationConfig(MODID, ConfigMigrationHandler.CFG_VERSION, ConfigMigrationHandler::migrate);
+    }
 
     @Mod.EventHandler
     public void preInit(FMLPreInitializationEvent event) {

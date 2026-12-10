@@ -1,0 +1,752 @@
+{
+	"rlmixins": {
+		"BetterFoliage Config": {
+			"Toggle Mixins": {
+				"Better Foliage Chunk XRay (BetterFoliage/ChunkAnimator)": "BetterFoliage Chunk Animation XRay Patch (BetterFoliage/ChunkAnimator)"
+			}
+		},
+		"BetterQuesting Config": {
+			"Toggle Mixins": {
+				"Advancement Tab Quest Replacement (Vanilla/BetterQuesting)": "Advancement Tab Quest Replacement (BetterQuesting)"
+			}
+		},
+		"BetterSurvival Config": {
+			"Toggle Mixins": {
+				"AntiWarp Handling (Vanilla/BetterSurvival)": "AntiWarp Handling (BetterSurvival)",
+				"Education Tweak (BetterSurvival)": "Education Balance (BetterSurvival/ScalingHealth)",
+				"InF Bow Multishot patch (IceAndFire/BetterSurvival)": "DragonBone Bow Multishot Patch (BetterSurvival/InFRLCraft)",
+				"Changeable Nunchaku Combo (BetterSurvival)": "Modifiable Nunchaku Combo (BetterSurvival)",
+				"Vampirism Cheese Patch (BetterSurvival)": "Vampirism Fix (BetterSurvival)",
+				"Penetration Fix (BetterSurvival/SpartanWeaponry/RLCombat)": "Penetration Damage Fix (BetterSurvival/SpartanWeaponry/RLCombat)",
+				"BetterSurvival TickDynamic Crash (BetterSurvival)": "Handler Optimizations (BetterSurvival)",
+				"BetterSurvival LivingUpdateHandler Optimization (BetterSurvival)": "Handler Optimizations (BetterSurvival)"
+			},
+			"Server Options": {
+				"Nunchaku Combo Max Modifier": ""
+			}
+		},
+		"Charm Config": {
+			"Server Options": {
+				"Register Cleansing Talisman (Charm)": "Cleansing Talisman (Charm)"
+			}
+		},
+		"ChunkAnimator Config": {
+			"Toggle Mixins": {
+				"ChunkAnimator XRay (Vanilla/ChunkAnimator)": "Chunk Animation XRay Patch (ChunkAnimator)"
+			}
+		},
+		"DefiledLands Config": {
+			"Toggle Mixins": {
+				"Scarlite Sword Config Effect (DefiledLands)": ""
+			},
+			"Server Options": {
+				"Scarlite Sword Effect": "",
+				"Scarlite Sword Effect Duration": "",
+				"Scarlite Sword Effect Amplifier": ""
+			}
+		},
+		"EpicSiegeMod Config": {
+			"Toggle Mixins": {
+				"Digging AI (Epic Siege Mod)": "Digging AI Patch (EpicSiegeMod)"
+			}
+		},
+		"InFRLCraft Config": {
+			"Toggle Mixins": {
+				"Stoned Horse Kill (CallableHorses/IceAndFire)": "Horse Death On Stoning (InFRLCraft/CallableHorses)",
+				"Enable AntiDragon Cheese (IceAndFire)": "Dragon Ticking Abuse Fix (InFRLCraft)"
+			}
+		},
+		"Inspirations Config": {
+			"Toggle Mixins": {
+				"Cauldron Failure Mundane (Inspirations)": ""
+			}
+		},
+		"JEI Config": {
+			"Toggle Mixins": {
+				"JEI Suppress Varied Commodities Errors (JEI)": "Suppress VariedCommodities Errors (JEI/VariedCommodities)",
+				"JEI Revert Bookmark Location Changes (JEI)": "Revert Bookmark Location Change (JEI)"
+			}
+		},
+		"LycanitesMobs Config": {
+			"Toggle Mixins": {
+				"Lycanite Targetting (LycanitesMobs/IceAndFire)": "Mob Targeting Fix (LycanitesMobs/InFRLCraft)"
+			}
+		},
+		"MoBends Config": {
+			"Toggle Mixins": {
+				"Disable MoBends Online Checks (MoBends)": "Disable Online Checks (MoBends)"
+			}
+		},
+		"PotionCore Config": {
+			"Toggle Mixins": {
+				"Delayed Launch (PotionCore)": "",
+				"Half Reach (PotionCore)": ""
+			},
+			"Server Options": {
+				"Register Encumbered": "Encumbered Potion Effect",
+				"Cure Potion cures during attacks": "Cure Applies On Attack"
+			}
+		},
+		"Quark Config": {
+			"Toggle Mixins": {
+				"Stoned Chicken Feather Fix (Quark/IceAndFire)": "Stone Statue Chicken Feather Fix (Quark/InFRLCraft)",
+				"Make Quark Hats Baubles (Quark/BaublesAPI)": "Hat Baubles (Quark/Baubles)"
+			}
+		},
+		"RLArtifacts Config": {
+			"Server Options": {
+				"Antidote Vessel checks on potion apply": "Antidote Vessel Enhancement",
+				"Antidote Vessel cures during attacks": "Antidote Vessel Enhancement"
+			}
+		},
+		"RLCombat Config": {
+			"Server Options": {
+				"Nether Bane Mob List": "",
+				"Nether Bane Weapon List": "",
+				"Nether Bane Multiply/Add": "",
+				"Nether Bane Damage Value": "",
+				"Enable Nether Bane (Requires RLCombat)": "Enable Nether Bane"
+			}
+		},
+		"RLMixins Config": {
+			"Server Options": {
+				"Register Steel Armor": "Steel Armor",
+				"Register Scarlite Armor": "Scarlite Armor",
+				"Register Antimagic Talisman": "Antimagic Talisman",
+				"Register Lesser Fire Resistance": "Lesser Fire Resistance Potion Effect",
+				"Register Cow Potion": "Cow Potion Effect",
+				"Register Additional Loot Functions": "Additional Loot Functions"
+			}
+		},
+		"Rustic Config": {
+			"Toggle Mixins": {
+				"Config Alcohol Effects (Rustic)": "",
+				"Coffee Cures Hangover (Rustic/Charm)": "Coffee Cures Inebriation (Rustic/Charm)"
+			},
+			"Server Options": {
+				"Ale Effect": "",
+				"Ale Maximum Duration Positive": "",
+				"Ale Maximum Duration Hunger": "",
+				"Ale Maximum Duration Nausea": "",
+				"Ale Inebriation Chance": "",
+				"Cider Effect": "",
+				"Cider Maximum Duration Positive": "",
+				"Cider Maximum Duration Poison": "",
+				"Cider Maximum Duration Nausea": "",
+				"Cider Inebriation Chance": "",
+				"Iron Wine Maximum Absorption": "",
+				"Iron Wine Maximum Duration Nausea": "",
+				"Iron Wine Maximum Damage": "",
+				"Iron Wine Inebriation Chance": "",
+				"Mead Effect": "",
+				"Mead Maximum Duration Positive": "",
+				"Mead Maximum Duration Wither": "",
+				"Mead Maximum Duration Nausea": "",
+				"Mead Inebriation Chance": "",
+				"Wildberry Wine Maximum Amplifier": "",
+				"Wildberry Wine Maximum Amplifier Increase": "",
+				"Wildberry Wine Amplifier Decrease": "",
+				"Wildberry Wine Maximum Duration Nausea": "",
+				"Wildberry Wine Inebriation Chance": "",
+				"Wine Maximum Duration Increase": "",
+				"Wine Maximum Duration": "",
+				"Wine Maximum Duration Decrease": "",
+				"Wine Maximum Duration Nausea": "",
+				"Wine Inebriation Chance": ""
+			}
+		},
+		"ScalingHealth Config": {
+			"Toggle Mixins": {
+				"ScalingHealth Death Desync (ScalingHealth)": "Death Health Desync (ScalingHealth)",
+				"ScalingHealth Bandaged Icon Fix (ScalingHealth)": "Bandaged Icon Fix (ScalingHealth)"
+			}
+		},
+		"SRParasites Config": {
+			"Toggle Mixins": {
+				"Replace Parasite Armor Models (SRParasites)": "",
+				"SRP Conversion Horse Kill (CallableHorses/SRParasites)": "Horse Death On Conversion (SRParasites/CallableHorses)",
+				"Rehandle Sentient Scythe Effect (SRParasites/RLCombat)": "Rehandle AOE Weapons (SRParasites/RLCombat)",
+				"Parasite Cleaver Effect Config (SRParasites)": "Modify Cleaver Effect (SRParasites)"
+			},
+			"Server Options": {
+				"Living Cleaver Amplifier": "",
+				"Sentient Cleaver Amplifier": "",
+				"Parasite Cleaver Effect": "Cleaver Effect",
+				"Parasite Armor Fear Curing": "Parasite Armor Fear Cure",
+				"Parasite Armor Viral Curing": "Parasite Armor Viral Cure",
+				"Parasite Armor Fear Max Amplifier": "Parasite Armor Fear Cure Max Amplifier",
+				"Parasite Armor Viral Max Amplifier": "Parasite Armor Viral Cure Max Amplifier"
+			}
+		},
+		"Vanilla Config": {
+			"Toggle Mixins": {
+				"Chunk OnBlockAdded ConcretePowder Disable (Vanilla)": "ConcretePowder Skip OnBlockAdded (Vanilla)"
+			}
+		}
+	},
+	"fermiummixins": {
+		"AdvancedRocketry Config": {
+			"Toggle Mixins": {
+				"Advanced Rocketry Orbital Overrides (Advanced Rocketry)": "Orbital Overrides Patch (AdvancedRocketry)"
+			},
+			"Server Options": {
+				"Advanced Rocketry Orbital Period Overrides": "Orbital Period Overrides",
+				"Advanced Rocketry Orbital Period Multipliers": "Orbital Period Multipliers"
+			}
+		},
+		"AnvilPatch Config": {
+			"Toggle Mixins": {
+				"Anvil Too Expensive (Vanilla/AnvilPatch)": "Anvil Too Expensive Fix (AnvilPatch)"
+			}
+		},
+		"AstikorCarts Config": {
+			"Toggle Mixins": {
+				"Boss AstikorCart Cheese (Vanilla/AstikorCarts/InfernalMobs/ScalingHealth/Champions)": "Boss Cart Prevention (AstikorCarts)",
+				"Force Cart Unpull Over Distance (AstikorCarts)": "Cart Distance Fix (AstikorCarts)"
+			},
+			"Server Options": {
+				"Cart Distance Limit": "",
+				"All Mob Cart Cheese": "All Mob Cart Prevention"
+			}
+		},
+		"Battletowers Config": {
+			"Toggle Mixins": {
+				"Battletower Golem Attack Target Patch (Battletowers)": "Golem Attack Target Patch (Battletowers)"
+			}
+		},
+		"BetterFoliage Config": {
+			"Toggle Mixins": {
+				"BetterFoliage Whitelist/Blacklist Cache (BetterFoliage)": "",
+				"BetterFoliage Geometry Offset (BetterFoliage)": ""
+			}
+		},
+		"BetterNether Config": {
+			"Toggle Mixins": {
+				"Stalagnate Bowl Fix (BetterNether)": "",
+				"BetterNether Memory Leak Fix (BetterNether)": "",
+				"BetterNether Double Slab Drop Fix (BetterNether)": "",
+				"BetterNether Door Dupe Fix (BetterNether)": ""
+			}
+		},
+		"BetterQuestingStandard Config": {
+			"Toggle Mixins": {
+				"BetterQuesting Memory Leak Fix (BetterQuesting Standard Expansion)": "BetterQuesting Memory Leak Fix (BetterQuestingStandardExpansion)"
+			}
+		},
+		"BiomesOPlenty Config": {
+			"Toggle Mixins": {
+				"Prevent Nether Wasp Farming (Vanilla/BOP)": "Prevent Nether Wasp Farming (BiomesOPlenty)"
+			}
+		},
+		"Bloodmoon Config": {
+			"Toggle Mixins": {
+				"Bloodmoon Optifine Patch (Bloodmoon)": "Bloodmoon Optifine Compat Patch (Bloodmoon)",
+				"Bloodmoon Loot Pickup Fix (Vanilla/Bloodmoon)": "Bloodmoon Loot Pickup Fix (Bloodmoon)",
+				"Bloodmoon Spawning Performance (Bloodmoon)": "Bloodmoon Spawner Performance (Bloodmoon)"
+			}
+		},
+		"BountifulBaubles Config": {
+			"Toggle Mixins": {
+				"Flare Gun Rework (BountifulBaubles)": "",
+				"Reforging Binding Fix (BountifulBaubles)": "",
+				"Cobalt Shield Increased Resistance (BountifulBaubles)": "",
+				"Broken Heart Rework (BountifulBaubles/FirstAid)": "Broken Heart First Aid Fix (BountifulBaubles/FirstAid)",
+				"Trumpet Gluttony (BountifulBaubles/TrumpetSkeleton)": "Gluttony Ignore Trumpet Fix (BountifulBaubles/TrumpetSkeleton)",
+				"Obsidian Skull/Shield Rework (BountifulBaubles)": "Fire Resistance Baubles Rework (BountifulBaubles)",
+				"BountifulBaubles isShield Fix (BountifulBaubles)": "Enchantment isShield Fix (BountifulBaubles)"
+			},
+			"Server Options": {
+				"Cobalt Shield Cancels Knockback (Bountiful Bauble)": "Cobalt Shield Cancels Knockback (BountifulBaubles)"
+			}
+		},
+		"CarryOn Config": {
+			"Toggle Mixins": {
+				"CarryOn Ungenerated Chest Patch (CarryOn)": "Ungenerated Chest Patch (CarryOn)",
+				"CarryOn Pig Saddle Patch (CarryOn)": "Saddled Pig Fix (CarryOn)",
+				"CarryOn Passenger Rider Death Fix (CarryOn)": "Passenger Rider Death Fix (CarryOn)"
+			}
+		},
+		"Champions Config": {
+			"Toggle Mixins": {
+				"No Infernal Champions (Champions/InfernalMobs)": "Prevent Infernal Champions (Champions/InfernalMobs)",
+				"Infested Summon Tag (Champions/TrinketsAndBaubles)": "Prevent Infested Farming (Champions)",
+				"Jailer Champion Time (Champions)": "Jailer Time Fix (Champions)",
+				"Champion Death Message Tweak (Champions)": "Death Message Tweak (Champions)",
+				"Champion Potion Invis (Champions)": "Potion Particle Visibility (Champions)",
+				"Champion Reflective Damage Fix (Champions)": "Reflecting Damage Fix (Champions)"
+			}
+		},
+		"Charm Config": {
+			"Toggle Mixins": {
+				"Rusting Curse Negative Durability Patch (Charm)": "",
+				"Prevent Shulker Crate Insertion (Vanilla/Charm)": "Prevent Shulker Crate Insertion (Charm)",
+				"Magnetic Dupe Patch (Charm)": "Magnetic Enchant Dupe Patch (Charm)",
+				"Colored Rune Portals only teleport players (Quark/Charm)": "Colored Rune Portal Player Only (Charm)"
+			}
+		},
+		"ClassyHats Config": {
+			"Toggle Mixins": {
+				"Fix ClassyHats Hat Container Null Player Crash (ClassyHats)": "Hat Stand Crash (ClassyHats)"
+			}
+		},
+		"CodeChickenLib Config": {
+			"Toggle Mixins": {
+				"CodeChickenLib Chunk Unwatch Lag (CodeChickenLib)": "Chunk Unwatch Lag Patch (CodeChickenLib)"
+			}
+		},
+		"CorpseComplex Config": {
+			"Toggle Mixins": {
+				"CorpseComplex XP Death Fix (CorpseComplex)": "XP Return Fix (CorpseComplex)"
+			}
+		},
+		"CosmeticArmorReworked Config": {
+			"Toggle Mixins": {
+				"Cosmetic Armor Blacklist (CosmeticArmorReworked)": ""
+			},
+			"Server Options": {
+				"Cosmetic Armor Item Blacklist": "",
+				"Cosmetic Armor Item Whitelist Toggle": ""
+			}
+		},
+		"DefiledLands Config": {
+			"Toggle Mixins": {
+				"Modify BookWyrm Max Level (DefiledLands)": "",
+				"Defiled Corruption Improvements (DefiledLands)": "Corruption Performance Improvements (DefiledLands)"
+			},
+			"Server Options": {
+				"Defiled Corruption Chance": "",
+				"BookWyrm Maximum Level": ""
+			}
+		},
+		"Disenchanter Config": {
+			"Toggle Mixins": {
+				"Disenchanting Table Crash Patch (Disenchanter)": "Table GUI Crash Fix (Disenchanter)"
+			}
+		},
+		"DoomlikeDungeons Config": {
+			"Toggle Mixins": {
+				"Doomlike Dungeon No Theme Error (DoomlikeDungeons)": "Dungeon Theme Error (DoomlikeDungeons)"
+			}
+		},
+		"DramaticTrees Config": {
+			"Toggle Mixins": {
+				"DT Leaves Ignore Light on WorldGen (DynamicTrees)": "WorldGen Leaves Lighting Lag Fix (DramaticTrees)",
+				"DynamicTrees AABB Cache (DynamicTrees)": "Collision Box Cache (DramaticTrees)",
+				"DramaticTrees Falling Overhaul (DramaticTrees)": "Tree Falling Overhaul (DramaticTrees)"
+			},
+			"Server Options": {
+				"DramaticTrees Debug Collision Names": "Debug Tree Collision Names",
+				"DramaticTrees Non-Solid Blocks": "Tree Falling Non-Solid Blocks",
+				"DramaticTrees Non-Solid Breakable Blocks": "Tree Falling Non-Solid Breakable Blocks",
+				"DramaticTrees Solid Breakable Blocks": "Tree Falling Solid Breakable Blocks"
+			}
+		},
+		"DynamicSurroundings Config": {
+			"Toggle Mixins": {
+				"Chat Bubble Config (DSurroundings)": "Custom Entity Chat Bubbles (DynamicSurroundings)",
+				"Potion Amplifier Visibility (DSHuds)": "Potion Amplifier Visibility (DynamicSurroundings/DSHuds)",
+				"DSurround Chat Bubble Shaders Patch (DSurround)": "Entity Chat Bubble Shaders Patch (DynamicSurroundings/Optifine)",
+				"DSHuds Barometer Patch (DSHuds/Inspirations)": "Display Barometer/Photometer Information (DynamicSurroundings/DSHuds/Inspirations)"
+			}
+		},
+		"ElenaiDodge Config": {
+			"Toggle Mixins": {
+				"Elenai Dodge Better Tick Performance (Elenai Dodge)": "Tick Performance Improvement (ElenaiDodge)"
+			}
+		},
+		"FancyMenu Config": {
+			"Toggle Mixins": {
+				"FancyMenu Server Crash (FancyMenu)": ""
+			}
+		},
+		"FirstAid Config": {
+			"Toggle Mixins": {
+				"Fix FirstAid Health Display (FirstAid)": "Fix Health Display (FirstAid)"
+			},
+			"Client Options": {
+				"First Aid draw health as numbers Threshold": "Draw Health As Numbers Threshold (FirstAid)"
+			}
+		},
+		"FoodExpansion Config": {
+			"Toggle Mixins": {
+				"Horse Meat From Llamas Fix (FoodExpansion)": ""
+			}
+		},
+		"ForgottenItems Config": {
+			"Toggle Mixins": {
+				"Vein Pickaxe Patch (ForgottenItems)": "Vein Pickaxe Abuse Patch (ForgottenItems)",
+				"ForgottenItems Rune Fix (ForgottenItems)": "Broken Rune Fix (ForgottenItems)",
+				"ForgottenItems Fix Binding NBT (ForgottenItems)": "Bound Tools Lost NBT Fix (ForgottenItems)"
+			}
+		},
+		"InfernalMobs Config": {
+			"Toggle Mixins": {
+				"Infernal Particle Spam (InfernalMobs)": ""
+			}
+		},
+		"Inspirations Config": {
+			"Toggle Mixins": {
+				"Remove Shield Protection Enchant (Inspirations)": "Remove Shield Protection Enchants (Inspirations)",
+				"Inspirations Bookshelf Color Crash Fix (Inspirations)": "Bookshelf Color Crash Fix (Inspirations)"
+			},
+			"Server Options": {
+				"Milking Cooldown Fix (Inspirations)": ""
+			}
+		},
+		"ItemPhysics Config": {
+			"Toggle Mixins": {
+				"Item Reach Attribute (ItemPhysics)": "Item Pickup Reach Attribute (ItemPhysics/ReachFix)",
+				"ItemPhysics Q CarryOn Fix (CarryOn/ItemPhysics)": "CarryOn Q Fix (ItemPhysics/CarryOn)",
+				"Fix ItemPhysic calling ClientSide method on server (Vanilla/ItemPhysic)": "Server Crash Fix (ItemPhysics)"
+			}
+		},
+		"JEI Config": {
+			"Toggle Mixins": {
+				"JEI Ignore Anvil Recipes (JEI)": "Ignore Anvil Enchantment Recipes (JEI)"
+			}
+		},
+		"Locks Config": {
+			"Toggle Mixins": {
+				"Locks Keyring GUI Dupe Patch (Locks)": "Keyring Dupe Patch (Locks)"
+			}
+		},
+		"LostCities Config": {
+			"Toggle Mixins": {
+				"Lost Cities No Respawn (Lost Cities)": "Disable Respawn In Dimension (LostCities)"
+			}
+		},
+		"LycanitesMobs Config": {
+			"Toggle Mixins": {
+				"Lycanite Render Box (LycanitesMobs)": "Render Box Resize (LycanitesMobs)",
+				"Spriggan Growth Rate Override (LycanitesMobs)": "Spriggan Growth Rate Override Patch (LycanitesMobs)",
+				"LycanitesMobs Asmodeus Hellshield Minion Patch (LycanitesMobs)": "Asmodeus Minion Patch (LycanitesMobs)",
+				"Fix LycanitesMobs Charges in Item Frames (LycanitesMobs)": "Allow Charges In Item Frames (LycanitesMobs)"
+			},
+			"Server Options": {
+				"Spriggan Farming Rate": "Spriggan Growth Rate Override Value"
+			}
+		},
+		"MoBends Config": {
+			"Toggle Mixins": {
+				"MoBends Memory Leak Fix (MoBends)": "MoBends Memory Leak Patches (MoBends)",
+				"MoBends Arrow Trail Patch (MoBends)": "MoBends Memory Leak Patches (MoBends)",
+				"Fix Duplicate MoBends Render ID Crash (Vanilla/MoBends)": "Fix Duplicate Render ID Crash (MoBends)"
+			}
+		},
+		"Neat Config": {
+			"Toggle Mixins": {
+				"Neat Shaders Patch (Neat)": "Health Bar Shaders Patch (Neat)"
+			}
+		},
+		"NoTreePunching Config": {
+			"Toggle Mixins": {
+				"Clay Tool Enchant Patch (NoTreePunching)": "",
+				"Mattock Breaking Patch (NoTreePunching)": "Mattock Durability Patch (NoTreePunching)"
+			}
+		},
+		"OpenTerrainGenerator Config": {
+			"Toggle Mixins": {
+				"Force OTG No Set Spawn (OTG)": "Force Vanilla Spawning (OpenTerrainGenerator)",
+				"OTG Save To Disk Crash Checks (OTG)": "Save To Disk Crash Improvement (OpenTerrainGenerator)",
+				"OTG World-Gen Crash Checks (OTG)": "World Gen Crash Improvement (OpenTerrainGenerator)",
+				"OTG CustomStructureCache Improve Load Speed (OTG)": "CustomStructureCache Improve Load Speed (OpenTerrainGenerator)",
+				"Force Disable OTG Pregenerator Ticking (OTG)": "Force Disable Pregenerator (OpenTerrainGenerator)"
+			},
+			"Server Options": {
+				"OTG Populate Lock Time": "Populate Lock Time",
+				"OTG SaveToDisk Lock Time": "SaveToDisk Lock Time"
+			}
+		},
+		"PotionCore Config": {
+			"Toggle Mixins": {
+				"Invert Buffs Only (PotionCore)": "Invert Debuff Only (PotionCore)",
+				"Prevent Revival Potion on Non-Players (PotionCore)": "Revival Player Only (PotionCore)"
+			}
+		},
+		"QualityTools Config": {
+			"Toggle Mixins": {
+				"QualityTools Reforge Station Button Shows Quality (QualtiyTools)": "Reforge Station Shows Quality (QualityTools)",
+				"QualityTools Limit Modifiers (QualtiyTools)": "Limit Modifier Checks (QualityTools)"
+			}
+		},
+		"Quark Config": {
+			"Toggle Mixins": {
+				"Stoneling Dupe Patch (Quark)": "",
+				"Sync Sign Edit Config (Quark)": "",
+				"Stoneling Eyeheight Stall Patch (Quark)": "",
+				"Stoneling Spawn Patch (Quark)": "",
+				"Quark Chest Boat Dupe (Quark)": "Chest Boat Dupe (Quark)",
+				"Quark Chat Link NBT Crash (Quark)": "Chat Link NBT Crash (Quark)",
+				"EnderWatcher Performance Patch (Quark)": "Ender Watcher Performance Patch (Quark)",
+				"Quark Springy Slime Force Disable (Quark)": "Springy Slime Force Disable (Quark)",
+				"Quark Emotes Force Disable (Quark)": "Emotes Force Disable (Quark)",
+				"Quark Force Disable Potion Colorizer (Quark)": "Potion Colorizer Force Disable (Quark)",
+				"Quark Reduced Villager Double Door AI Checks (Quark)": "Reduced Villager Double Door AI Checks (Quark)",
+				"Quark Rune Optifine Fix (Quark)": "Optifine Rune Render Fix (Quark)",
+				"Quark Enchanted Book Tooltip Rendering Patch (Quark)": "Enchanted Book Tooltip Rendering Patch (Quark)",
+				"Usage Ticker stays visible (Quark)": "Usage Ticker Forced Visible (Quark)"
+			}
+		},
+		"Reskillable Config": {
+			"Toggle Mixins": {
+				"Player Tracking Patch (Reskillable)": "",
+				"SeedFood Bypass Lock (Reskillable)": "",
+				"HungryFarmer Rework (Reskillable)": "",
+				"Wyrm Osmosis (Reskillable/DefiledLands)": "Golden BookWyrm Osmosis (Reskillable/DefiledLands)",
+				"Undershirt Rework (Reskillable/FirstAid)": "Undershirt Compat (Reskillable/FirstAid)",
+				"Road Walk Rework (Reskillable)": "RoadWalk Rework (Reskillable)",
+				"Reskillable Indirect Self Damage Patch (Reskillable)": "Indirect Self Damage Patch (Reskillable)",
+				"HungryFarmer Blacklist (Reskillable)": "HungryFarmer Rework (Reskillable)"
+			},
+			"Server Options": {
+				"Hungry Farmer Blacklist": "HungryFarmer Food Blacklist",
+				"Hungry Farmer Fires Forge Event": "HungryFarmer Fires Forge Events"
+			}
+		},
+		"RoughTweaks Config": {
+			"Toggle Mixins": {
+				"Healing Salve Bowl Return Fix (RoughTweaks)": "Healing Salve Bowl Fix (RoughTweaks)"
+			}
+		},
+		"SereneSeasons Config": {
+			"Toggle Mixins": {
+				"SereneSeasons Reflection Caching Patch (SereneSeasons)": "Reflection Caching Fix (SereneSeasons)"
+			}
+		},
+		"SimpleDifficulty Config": {
+			"Toggle Mixins": {
+				"Purified Rain Water (SimpleDifficulty)": "",
+				"Rain Collector Canteen Fix (SimpleDifficulty)": ""
+			}
+		},
+		"SpawnerControl Config": {
+			"Toggle Mixins": {
+				"Destroyed Spawner Summon Tag (MobSpawnerControl/TrinketsAndBaubles)": "Spawner Farming Fix (MobSpawnerControl)",
+				"Zombie Curing Ticks Spawners (Vanilla/MobSpawnerControl)": "Curing/Conversion Ticks Spawners (MobSpawnerControl)"
+			},
+			"Server Options": {
+				"Spawner Control Grace Threshold": "Spawner Farming Fix Threshold"
+			}
+		},
+		"Switchbow Config": {
+			"Toggle Mixins": {
+				"Switchbow Quiver Patch (Switchbow)": "Quiver Dupe Fix (Switchbow)",
+				"Switchbow Love Arrow Dupe Fix (Switchbow)": "Love Arrow Dupe Fix (Switchbow)",
+				"Switchbow Luck Arrow Looting Set Fix (Switchbow)": "Luck Arrow Looting Fix (Switchbow)"
+			}
+		},
+		"Toolbelt Config": {
+			"Toggle Mixins": {
+				"ToolBelt Belt GUI Dupe Patch (ToolBelt)": "Belt GUI Dupe Fix (ToolBelt)"
+			}
+		},
+		"Vanilla Config": {
+			"Toggle Mixins": {
+				"Health Desync Patch (Vanilla)": "",
+				"Mending Priorities (Vanilla)": "",
+				"Giant Zombie Spawn Fix (Vanilla)": "",
+				"Potion Amplifier Visibility (Vanilla)": "",
+				"Nuke Advancements (Vanilla)": "",
+				"Spawn Chunk Radius Patch (Vanilla)": "",
+				"Untipped Arrow Particles Fix (Vanilla)": "",
+				"Mineshaft Biome Blacklist Patch (Vanilla)": "",
+				"Allow Hoe Repairing (Vanilla)": "",
+				"Weather Timing Config (Vanilla)": "",
+				"Furnace XP Limit Fix (Vanilla)": "",
+				"Fix Delayed Packet Errors (Vanilla)": "",
+				"Additional Caves and Ravines Carver Blocks (Vanilla)": "",
+				"Merge XP Orbs (Vanilla)": "",
+				"Outdated Chunk Data (Vanilla)": "MC-119971 Outdated Chunk Data Patch (Vanilla)",
+				"Boss Cart/Boat Cheese (Vanilla/InfernalMobs/ScalingHealth/Champions)": "Boss Vehicle Prevention (Vanilla)",
+				"Configurable Fall (Vanilla)": "Configurable Water Fall Damage Reduction (Vanilla)",
+				"Lowered Crouch (Vanilla)": "Lowered Crouch Eye Height (Vanilla)",
+				"Smoothed Crouching (Vanilla)": "Smooth Crouching (Vanilla)",
+				"Entity Tracker Desync (Vanilla)": "MC-92916 Entity Tracker Desync Patch (Vanilla)",
+				"Missing Particle Rendering (Vanilla)": "Particle Render Patch (Vanilla)",
+				"Chunk Entity List (Vanilla)": "MC-108469 Chunk Entity List Patch (Vanilla)",
+				"Stop Pigmen Portal Spawning (Vanilla)": "Stop Pigmen Portal Spawns (Vanilla)",
+				"Vanilla stackable Soups return bowls correctly (Vanilla)": "Stackable Soup Return Bowls Fix (Vanilla)",
+				"Tipped Arrow Blacklist (Vanilla)": "Allow Tipped Arrow Blacklist (Vanilla)",
+				"EXPERIMENTAL: Teleporting Lag Patch (Vanilla)": "Teleporting Lag Patch (Vanilla)",
+				"Stray/Husk Sky Spawning Fix (Vanilla)": "Stray/Husk Spawning Fix (Vanilla)",
+				"Idle Guardian No Sink (Vanilla)": "Prevent Idle Guardian Sinking (Vanilla)",
+				"Stop Sleeping Resetting Weather MC-63340 (Vanilla)": "MC-63340 Stop Sleep Resetting Weather (Vanilla)",
+				"Cache WorldBorder currentTime (Vanilla)": "World Border Time Cache (Vanilla)",
+				"Remove Water Chunk Gen Ticking (Vanilla)": "Water Chunk Gen Ticking Fix (Vanilla)",
+				"Forge Suppress Dangerous Prefix Errors (Forge)": "Suppress Dangerous Prefix Errors (Vanilla)",
+				"Forge Suppress Broken Ore Dictionary Errors (Forge)": "Suppress Broken Ore Dictionary Errors (Vanilla)",
+				"Random Respawn Attempt Safety (Vanilla)": "Random Respawn Placement Protection (Vanilla)",
+				"Modify Gamma Max And Min (Vanilla)": "Allow Clamping Gamma (Vanilla)",
+				"Cache Player Chunk Visibility (Vanilla)": "Chunk Visibility Cache (Vanilla)",
+				"World Flammable BlockPos Replacement (Vanilla)": "World Flammable BlockPos Patch (Vanilla)",
+				"Particle Collision Defaults (Vanilla)": "Particle Collision Fix (Vanilla)",
+				"Fix Player Model Death Shake (Vanilla)": "Player Death Shake Fix (Vanilla)",
+				"Suppress EntityTracker Removed Entity Warnings (Vanilla)": "Suppress AddPacket For Removed Entity Warnings (Vanilla)",
+				"Prevent Mob spawns in lazy loaded chunks (Vanilla)": "Prevent Mob Spawns in Lazy Chunks (Vanilla)",
+				"Suppress Unknown Passengers Warnings (Vanilla)": "Suppress Received Passengers For Unknown Entity Warnings (Vanilla)",
+				"Fix Hardcore World Not Unloading (Vanilla)": "Hardcore Game Over Unloading Fix (Vanilla)",
+				"Dimension Custom Filler Block (Vanilla)": "Custom Dimension Filler Block (Vanilla)",
+				"Maximum Bedrock Generation Range (Vanilla)": "Maximum Bedrock Generation Range Config (Vanilla)",
+				"Cancel false clientside addPotionEffect calls (Vanilla)": "Cancel Incorrect Clientside addPotionEffect Calls (Vanilla)",
+				"Fix Close Trading/Beacon GUI Drops Item (Vanilla)": "Beacon/Merchant GUI Item Drop Fix (Vanilla)"
+			},
+			"Server Options": {
+				"Tipped Arrow Blacklist": "",
+				"Fall Distance Reduction in Water": "",
+				"Stop Lightning Destroying Items": "",
+				"Allow Entity View Distance Override (Vanilla)": "",
+				"Entity View Distance Override List": "",
+				"Spawn Chunk Radius": "",
+				"Mineshaft Biome Name Blacklist": "",
+				"Mineshaft Biome Type Blacklist": "",
+				"Fix Weather Reset on Sleep Conditionally": "",
+				"Thunder Duration Range Ticks": "",
+				"Thunder Duration Minimum Ticks": "",
+				"Thunder Time Until Start Range Ticks": "",
+				"Thunder Time Until Start Minimum Ticks": "",
+				"Rain Duration Range Ticks": "",
+				"Rain Duration Minimum Ticks": "",
+				"Rain Time Until Start Range Ticks": "",
+				"Rain Time Until Start Minimum Ticks": "",
+				"Cave and Ravine Carver Block List": "",
+				"Random Respawn Protection Attempts": "Respawn Protection Attempts",
+				"All Mob Cart Cheese": "All Mob Vehicle Prevention",
+				"Dimension Filler Block Override List": "Custom Dimension Filler Block Override List",
+				"Bedrock Max Range": "Maximum Bedrock Generation Range",
+				"XP Orb max XP value": "XP Orb Max Merged Value",
+				"XP Orb earliest merge tick": "XP Orb Earliest Merge Tick"
+			},
+			"Client Options": {
+				"Minimum Gamma Value": "",
+				"Maximum Gamma Value": "",
+				"Particle Collision Classes": "Particle Retain Collision List"
+			}
+		},
+		"Waystones Config": {
+			"Toggle Mixins": {
+				"Rework Waystone Used Name Check (Waystones)": ""
+			},
+			"Server Options": {
+				"Village Waystones Remove Biome Name": ""
+			}
+		}
+	},
+	"oldDefaults": {
+		"Server Options": {
+			"Advanced Rocketry Orbital Period Multipliers": [],
+			"Advanced Rocketry Orbital Period Overrides": [],
+			"Ale Effect": "lycanitesmobs:immunization",
+			"Ale Inebriation Chance": 0.5,
+			"Ale Maximum Duration Hunger": 6000,
+			"Ale Maximum Duration Nausea": 6000,
+			"Ale Maximum Duration Positive": 12000,
+			"Bedrock Max Range": 5,
+			"BookWyrm Maximum Level": 30,
+			"Cart Distance Limit": 32,
+			"Cave and Ravine Carver Block List": [],
+			"Cider Effect": "potioncore:magic_shield",
+			"Cider Inebriation Chance": 0.5,
+			"Cider Maximum Duration Nausea": 6000,
+			"Cider Maximum Duration Poison": 1200,
+			"Cider Maximum Duration Positive": 12000,
+			"Cosmetic Armor Item Blacklist": [],
+			"Defiled Corruption Chance": 0.5,
+			"Dimension Filler Block Override List": [],
+			"DramaticTrees Non-Solid Blocks": [
+				"dynamictrees:leaves0",
+				"minecraft:leaves",
+				"minecraft:vine",
+				"minecraft:double_plant",
+				"minecraft:tallgrass",
+				"notreepunching:loose_rock/stone",
+				"notreepunching:loose_rock/sandstone"
+			],
+			"DramaticTrees Non-Solid Breakable Blocks": [
+				"dynamictrees:leaves0",
+				"minecraft:leaves",
+				"minecraft:vine",
+				"minecraft:double_plant",
+				"minecraft:tallgrass"
+			],
+			"DramaticTrees Solid Breakable Blocks": [],
+			"Fall Distance Reduction in Water": 4,
+			"Hungry Farmer Blacklist": [
+				""
+			],
+			"Iron Wine Inebriation Chance": 0.5,
+			"Iron Wine Maximum Absorption": 10,
+			"Iron Wine Maximum Damage": 5,
+			"Iron Wine Maximum Duration Nausea": 6000,
+			"Living Cleaver Amplifier": 0,
+			"Lucky Horseshoe Dungeon Weight": 10,
+			"Mead Effect": "lycanitesmobs:rejuvenation",
+			"Mead Inebriation Chance": 0.5,
+			"Mead Maximum Duration Nausea": 6000,
+			"Mead Maximum Duration Positive": 6000,
+			"Mead Maximum Duration Wither": 800,
+			"Mineshaft Biome Name Blacklist": [
+				""
+			],
+			"Mineshaft Biome Type Blacklist": [
+				""
+			],
+			"Nether Bane Damage Value": 4,
+			"Nether Bane Mob List": [
+				"minecraft:wither_skeleton",
+				"minecraft:zombie_pigman",
+				"minecraft:blaze",
+				"minecraft:magma_cube",
+				"minecraft:wither"
+			],
+			"Nether Bane Weapon List": [
+				""
+			],
+			"Nunchaku Combo Max Modifier": 1,
+			"OTG Populate Lock Time": 10,
+			"OTG SaveToDisk Lock Time": 10,
+			"Parasite Armor Fear Max Amplifier": 1,
+			"Parasite Armor Viral Max Amplifier": 2,
+			"Parasite Cleaver Effect": "potioncore:vulnerable",
+			"Rain Duration Minimum Ticks": 12000,
+			"Rain Duration Range Ticks": 12000,
+			"Rain Time Until Start Minimum Ticks": 12000,
+			"Rain Time Until Start Range Ticks": 168000,
+			"Random Respawn Protection Attempts": 0,
+			"Register Additional Loot Functions": true,
+			"Scarlite Sword Effect": "lycanitesmobs:leech",
+			"Scarlite Sword Effect Amplifier": 1,
+			"Scarlite Sword Effect Duration": 20,
+			"Sentient Cleaver Amplifier": 1,
+			"Spawn Chunk Radius": 0,
+			"Spawner Control Grace Threshold": 40,
+			"Spriggan Farming Rate": 20,
+			"Thunder Duration Minimum Ticks": 3600,
+			"Thunder Duration Range Ticks": 12000,
+			"Thunder Time Until Start Minimum Ticks": 12000,
+			"Thunder Time Until Start Range Ticks": 168000,
+			"Tipped Arrow Blacklist": [
+				""
+			],
+			"Wildberry Wine Amplifier Decrease": 1,
+			"Wildberry Wine Inebriation Chance": 0.5,
+			"Wildberry Wine Maximum Amplifier": 2,
+			"Wildberry Wine Maximum Amplifier Increase": 1,
+			"Wildberry Wine Maximum Duration Nausea": 6000,
+			"Wine Inebriation Chance": 0.5,
+			"Wine Maximum Duration": 12000,
+			"Wine Maximum Duration Decrease": 2400,
+			"Wine Maximum Duration Increase": 2400,
+			"Wine Maximum Duration Nausea": 6000,
+			"XP Orb earliest merge tick": 100,
+			"XP Orb max XP value": 100
+		},
+		"Client Options": {
+			"First Aid draw health as numbers Threshold": 16,
+			"Maximum Gamma Value": 1,
+			"Minimum Gamma Value": 0,
+			"Particle Collision Classes": [
+				""
+			]
+		}
+	}
+}
