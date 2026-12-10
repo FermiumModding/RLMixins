@@ -31,6 +31,12 @@ public class VanillaConfig {
 	@MixinConfig.MixinToggle(earlyMixin = "mixins.rlmixins.early.vanilla.endportalattributes.json", defaultValue = false)
 	public boolean keepAttributesOnEndExit = false;
 
+	@Config.Comment("Silences broken advancement error messages")
+	@Config.Name("Broken Advancement Log Spam Silence (Vanilla/Forge)")
+	@Config.RequiresMcRestart
+	@MixinConfig.MixinToggle(earlyMixin = "mixins.rlmixins.early.vanilla.advancementspam.json", defaultValue = false)
+	public boolean silenceBrokenAdvancements = false;
+
 	@Config.Comment("Chance on curing zombie villagers to increase their prices and/or remove xp from some of their trades, per trade" + "\n" +
 			"Requires \"Cured Zombie Villagers Keep Trades (Vanilla)\" enabled")
 	@Config.Name("Curing Trauma Chance (Vanilla)")

@@ -194,7 +194,8 @@
 		},
 		"Vanilla Config": {
 			"Toggle Mixins": {
-				"Chunk OnBlockAdded ConcretePowder Disable (Vanilla)": "ConcretePowder Skip OnBlockAdded (Vanilla)"
+				"Chunk OnBlockAdded ConcretePowder Disable (Vanilla)": "ConcretePowder Skip OnBlockAdded (Vanilla)",
+				"Broken Advancement Log Spam Silence (Vanilla/Forge)": ""
 			}
 		}
 	},
