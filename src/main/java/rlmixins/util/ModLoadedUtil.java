@@ -16,6 +16,7 @@ public abstract class ModLoadedUtil {
 	public static final String DefiledLands_MODID = "defiledlands";
 	public static final String DistinctDamageDescriptions_MODID = "distinctdamagedescriptions";
 	public static final String DynamicTrees_MODID = "dynamictrees";
+	public static final String DynamicTreesBOP_MODID = "dynamictreesbop";
 	public static final String EpicSiegeMod_MODID = "epicsiegemod";
 	public static final String FirstAid_MOID = "firstaid";
 	public static final String InfernalMobs_MODID = "infernalmobs";

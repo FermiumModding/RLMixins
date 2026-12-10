@@ -55,7 +55,8 @@
 		},
 		"DynamicTrees Config": {
 			"Toggle Mixins": {
-				"Supress DT Branch Errors (DynamicTrees)": "Suppress Branch Errors (DynamicTrees)"
+				"Supress DT Branch Errors (DynamicTrees)": "Suppress Branch Errors (DynamicTrees)",
+				"Flowering Oak DT Fix (DynamicTrees/BOP/DTBOP)": "Flowering Oak Fix (DynamicTreesBOP)"
 			}
 		},
 		"EpicSiegeMod Config": {

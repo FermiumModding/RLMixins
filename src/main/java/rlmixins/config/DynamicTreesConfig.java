@@ -20,4 +20,17 @@ public class DynamicTreesConfig {
 			reason = "Requires original DynamicTrees, DramaticTrees doesn't print these errors"
 	)
 	public boolean suppressBranchErrors = false;
+	
+	@Config.Comment("Fixes Flowering Oak Leaves not working properly on Dynamic Trees (Not needed with DynamicTreesBOP 1.5.2+)")
+	@Config.Name("Flowering Oak Fix (DynamicTreesBOP)")
+	@Config.RequiresMcRestart
+	@MixinConfig.MixinToggle(lateMixin = "mixins.rlmixins.late.dynamictrees.floweringoak.json", defaultValue = false)
+	@MixinConfig.CompatHandling(
+			modid = ModLoadedUtil.DynamicTreesBOP_MODID,
+			targetVersionRange = "(,1.12.2-1.5.2)",
+			desired = true,
+			warnIngame = false,
+			reason = "Requires DynamicTreesBOP before 1.5.2, already fixed in 1.5.2"
+	)
+	public boolean floweringOakFix = false;
 }
