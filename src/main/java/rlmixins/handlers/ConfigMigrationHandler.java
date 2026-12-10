@@ -35,7 +35,7 @@ import rlmixins.util.ConfigMigrator;
  * An empty new name keeps the old name. "oldDefaults" holds the defaults of the old entries, as old category -> old name -> default.
  * Booleans missing there default to false.
  * <p>
- * An old value is only ported if it was changed from its old default, and only if the new entry is missing or still at its current default.
+ * An old value is ported if it was changed from its old default or if the default changed, and only if the new entry is missing or still at its current default.
  * Old subcategories (maps) are merged, keeping existing keys.
  * <p>
  * The entries that went to FermiumMixins are written into fermiummixins.cfg, even if FermiumMixins isn't installed yet, so its first start picks them up.
@@ -63,16 +63,29 @@ public class ConfigMigrationHandler {
 		migrateEntries(config, config, mapping.getAsJsonObject(RLMixins.MODID), oldDefaults, readDefaults(ConfigHandler.class));
 
 		File fmFile = new File(Loader.instance().getConfigDir(), FERMIUMMIXINS + ".cfg");
-		//Without an existing file every target is missing, so the defaults aren't needed
 		boolean fmFileExisted = fmFile.exists();
-		Map<String, Map<String, Object>> fmDefaults = fmFileExisted && Loader.isModLoaded(FERMIUMMIXINS) ? readFermiumMixinsDefaults() : null;
+		Map<String, Map<String, Object>> fmDefaults = Loader.isModLoaded(FERMIUMMIXINS) ? readFermiumMixinsDefaults() : null;
 		Configuration fm = new Configuration(fmFile);
 		migrateEntries(config, fm, mapping.getAsJsonObject(FERMIUMMIXINS), oldDefaults, fmDefaults);
+		migrateAvoidOceans(config, fm, fmDefaults);
 		if(fm.hasChanged()) fm.save();
 		else if(!fmFileExisted && !fmFile.delete()) RLMixins.LOGGER.warn("Failed to delete empty {}", fmFile);
 
 		for(String category : OLD_CATEGORIES) ConfigMigrator.removeCategory(config, "general." + category);
 		RLMixins.LOGGER.warn("Migrated pre-1.4.0 RLMixins config into rlmixins.cfg and fermiummixins.cfg, restart the game once for the mixin toggles to take effect.");
+	}
+
+	/**
+	 * "Random Respawn Avoid Oceans" became a biome type blacklist
+	 */
+	private static void migrateAvoidOceans(Configuration src, Configuration fm, @Nullable Map<String, Map<String, Object>> fmDefaults) {
+		Property avoidOceans = ConfigMigrator.getProperty(src, "general.Server Options", "Random Respawn Avoid Oceans");
+		if(avoidOceans == null) return;
+		String category = "general.Vanilla Config";
+		String name = "Respawn Protection Biome Type Blacklist";
+		Property biomeTypes = new Property(name, avoidOceans.getBoolean() ? new String[]{"OCEAN"} : new String[0], Property.Type.STRING);
+		Map<String, Object> categoryDefaults = fmDefaults == null ? null : fmDefaults.get(category.toLowerCase(Locale.ROOT));
+		copy(biomeTypes, new String[0], fm, category, name, categoryDefaults == null ? null : categoryDefaults.get(name), categoryDefaults != null);
 	}
 
 	private static JsonObject readMapping() {
@@ -157,9 +170,14 @@ public class ConfigMigrationHandler {
 		}
 
 		Property property = ConfigMigrator.getProperty(src, srcCategory, srcName);
-		if(property == null) return;
+		if(property != null) copy(property, oldDefault, dst, dstCategory, dstName, newDefault, knowsNewDefault);
+	}
+
+	private static void copy(Property property, @Nullable Object oldDefault,
+							 Configuration dst, String dstCategory, String dstName, @Nullable Object newDefault, boolean knowsNewDefault) {
 		if(oldDefault == null && property.getType() == Property.Type.BOOLEAN) oldDefault = false;
-		if(isDefault(property, oldDefault)) return;
+		boolean isOldDefault = isDefault(property, oldDefault);
+		if(isOldDefault && knowsNewDefault && isDefault(property, newDefault)) return;
 
 		Property existing = ConfigMigrator.getProperty(dst, dstCategory, dstName);
 		if(existing == null) {
@@ -175,8 +193,8 @@ public class ConfigMigrationHandler {
 			if(existing.isList()) existing.setValues(property.isList() ? property.getStringList() : new String[]{property.getString()});
 			else existing.setValue(property.getString());
 		}
-		else {
-			RLMixins.LOGGER.info("Not migrating config '{}.{}' because '{}.{}' was already changed", srcCategory, srcName, dstCategory, dstName);
+		else if(!isOldDefault) {
+			RLMixins.LOGGER.info("Not migrating config '{}' because '{}.{}' was already changed", property.getName(), dstCategory, dstName);
 		}
 	}
 
