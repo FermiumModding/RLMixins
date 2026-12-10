@@ -20,6 +20,9 @@ public class ConfigHandler {
 	@Config.Name("BetterSurvival Config")
 	public static final BetterSurvivalConfig BETTERSURVIVAL_CONFIG = new BetterSurvivalConfig();
 	
+	@Config.Name("BountifulBaubles Config")
+	public static final BountifulBaublesConfig BOUNTIFULBAUBLES_CONFIG = new BountifulBaublesConfig();
+	
 	@Config.Name("Charm Config")
 	public static final CharmConfig CHARM_CONFIG = new CharmConfig();
 	

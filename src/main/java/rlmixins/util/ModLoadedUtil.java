@@ -8,6 +8,7 @@ public abstract class ModLoadedUtil {
 	public static final String BetterFoliage_MODID = "betterfoliage";
 	public static final String BetterQuesting_MODID = "betterquesting";
 	public static final String BetterSurvival_MODID = "mujmajnkraftsbettersurvival";
+	public static final String BountifulBaubles_MODID = "bountifulbaubles";
 	public static final String CallableHorses_MODID = "callablehorses";
 	public static final String Champions_MODID = "champions";
 	public static final String Charm_MODID = "charm";

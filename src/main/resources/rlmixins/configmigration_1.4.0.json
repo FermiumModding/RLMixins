@@ -25,6 +25,14 @@
 				"Nunchaku Combo Max Modifier": ""
 			}
 		},
+		"BountifulBaubles Config": {
+			"Toggle Mixins": {
+				"Allow Changing Lucky Horseshoe Weight (BountifulBaubles)": ""
+			},
+			"Server Options": {
+				"Lucky Horseshoe Dungeon Weight": ""
+			}
+		},
 		"Charm Config": {
 			"Server Options": {
 				"Register Cleansing Talisman (Charm)": "Cleansing Talisman (Charm)"

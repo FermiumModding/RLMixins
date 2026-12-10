@@ -66,6 +66,7 @@ dependencies {
     compileOnly fg.deobf("curse.maven:betterfoliage-${betterfoliage_version}")
     compileOnly fg.deobf("curse.maven:betterquesting-${betterquesting_version}")
     compileOnly fg.deobf("curse.maven:bettersurvival-${bettersurvival_version}")
+    compileOnly fg.deobf("curse.maven:bountifulbaubles-${bountifulbaubles_version}")
     compileOnly fg.deobf("curse.maven:callablehorses-${callablehorses_version}")
     compileOnly fg.deobf("curse.maven:champions-${champions_version}")
     compileOnly fg.deobf("curse.maven:charm-${charm_version}")
