@@ -41,6 +41,9 @@ public class ConfigHandler {
 	@Config.Name("FirstAid Config")
 	public static final FirstAidConfig FIRSTAID_CONFIG = new FirstAidConfig();
 	
+	@Config.Name("FoodExpansion Config")
+	public static final FoodExpansionConfig FOODEXPANSION_CONFIG = new FoodExpansionConfig();
+	
 	@Config.Name("InFRLCraft Config")
 	public static final InFRLCraftConfig INFRLCRAFT_CONFIG = new InFRLCraftConfig();
 	

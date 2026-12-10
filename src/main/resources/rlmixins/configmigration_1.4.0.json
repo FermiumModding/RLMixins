@@ -64,6 +64,11 @@
 				"Digging AI (Epic Siege Mod)": "Digging AI Patch (EpicSiegeMod)"
 			}
 		},
+		"FoodExpansion Config": {
+			"Toggle Mixins": {
+				"Fix FoodExpansion Eating (FoodExpansion)": "Eating Fix (FoodExpansion)"
+			}
+		},
 		"InFRLCraft Config": {
 			"Toggle Mixins": {
 				"Stoned Horse Kill (CallableHorses/IceAndFire)": "Horse Death On Stoning (InFRLCraft/CallableHorses)",

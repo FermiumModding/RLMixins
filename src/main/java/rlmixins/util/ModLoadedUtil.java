@@ -19,6 +19,7 @@ public abstract class ModLoadedUtil {
 	public static final String DynamicTreesBOP_MODID = "dynamictreesbop";
 	public static final String EpicSiegeMod_MODID = "epicsiegemod";
 	public static final String FirstAid_MOID = "firstaid";
+	public static final String FoodExpansion_MODID = "foodexpansion";
 	public static final String InfernalMobs_MODID = "infernalmobs";
 	public static final String InFRLCraft_MODID = "iceandfire";
 	public static final String Inspirations_MODID = "inspirations";
