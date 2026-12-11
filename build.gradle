@@ -72,6 +72,7 @@ dependencies {
     compileOnly fg.deobf("curse.maven:champions-${champions_version}")
     compileOnly fg.deobf("curse.maven:charm-${charm_version}")
     compileOnly fg.deobf("curse.maven:chunkanimator-${chunkanimator_version}")
+    compileOnly fg.deobf("curse.maven:corpsecomplex-${corpsecomplex_version}")
     compileOnly fg.deobf("curse.maven:defiledlands-${defiledlands_version}")
     compileOnly fg.deobf("curse.maven:distinctdamagedescriptions-${distinctdamagedescriptions_version}")
     compileOnly fg.deobf("curse.maven:dynamictrees-${dynamictrees_version}")
@@ -94,6 +95,7 @@ dependencies {
     compileOnly fg.deobf("curse.maven:scalinghealth-${scalinghealth_version}")
     compileOnly fg.deobf("curse.maven:somanyenchantments-${somanyenchantments_version}")
     compileOnly fg.deobf("curse.maven:spartanweaponry-${spartanweaponry_version}")
+    compileOnly fg.deobf("curse.maven:wearable-backpacks-rlcraft-edition-${wearablebackpacks_version}")
 
     //CurseMaven Libs
     compileOnly fg.deobf("curse.maven:autoreglib-${autoreglib_version}")

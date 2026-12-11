@@ -13,6 +13,7 @@ public abstract class ModLoadedUtil {
 	public static final String Champions_MODID = "champions";
 	public static final String Charm_MODID = "charm";
 	public static final String ChunkAnimator_MODID = "chunkanimator";
+	public static final String CorpseComplex_MODID = "corpsecomplex";
 	public static final String DefiledLands_MODID = "defiledlands";
 	public static final String DistinctDamageDescriptions_MODID = "distinctdamagedescriptions";
 	public static final String DynamicTrees_MODID = "dynamictrees";
@@ -36,6 +37,7 @@ public abstract class ModLoadedUtil {
 	public static final String SpartanWeaponry_MODID = "spartanweaponry";
 	public static final String SRParasites_MODID = "srparasites";
 	public static final String TestDummy_MODID = "testdummy";
+	public static final String WearableBackpacks_MODID = "wearablebackpacks";
 
 	private static Boolean baublesLoaded = null;
 	private static Boolean betterSurvivalLoaded = null;

@@ -29,6 +29,9 @@ public class ConfigHandler {
 	@Config.Name("ChunkAnimator Config")
 	public static final ChunkAnimatorConfig CHUNKANIMATOR_CONFIG = new ChunkAnimatorConfig();
 	
+	@Config.Name("CorpseComplex Config")
+	public static final CorpseComplexConfig CORPSECOMPLEX_CONFIG = new CorpseComplexConfig();
+	
 	@Config.Name("DefiledLands Config")
 	public static final DefiledLandsConfig DEFILEDLANDS_CONFIG = new DefiledLandsConfig();
 	
